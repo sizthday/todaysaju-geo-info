@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>todaysaju-geo — 투데이사주 유튜브 분석 및 백업 도구</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+    h1, h2 { color: #111; }
+    .card { background: #f8f9fa; border: 1px solid #e1e4e8; border-radius: 8px; padding: 16px 20px; margin: 20px 0; }
+    nav a { margin-right: 16px; color: #0969da; text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e1e4e8; font-size: 0.9em; color: #555; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./index.html">홈</a>
+    <a href="./privacy.html">개인정보처리방침</a>
+    <a href="./terms.html">서비스 약관</a>
+  </nav>
+
+  <h1>todaysaju-geo</h1>
+  <p>
+    <strong>todaysaju-geo</strong>는 YouTube 채널 <strong>투데이사주(@todaysaju)</strong> 운영자가
+    자신의 공개 영상 메타데이터를 백업하고 검색 노출(SEO·GEO) 및 채널 성과를 분석하기 위해 사용하는
+    <strong>개인용 읽기 전용(Read-Only) 내부 관리 도구</strong>입니다.
+  </p>
+
+  <div class="card">
+    <h2>주요 기능</h2>
+    <ul>
+      <li><strong>공개 영상 메타데이터 조회 및 백업</strong>: YouTube Data API v3(<code>youtube.readonly</code>)를 통해 채널의 공개 영상 목록, 제목, 설명, 태그, 카테고리, 언어 및 공개 통계를 조회합니다.</li>
+      <li><strong>채널·영상 성과 분석</strong>: YouTube Analytics API(<code>yt-analytics.readonly</code>)를 통해 공개 영상별 조회수, 시청 시간, 구독자 증감 및 트래픽·검색 유입 통계를 집계합니다.</li>
+      <li><strong>읽기 전용 운영</strong>: 본 도구는 영상 수정, 삭제, 업로드, 공개 범위 변경, 댓글 작성 등 쓰기 작업을 수행하지 않습니다.</li>
+    </ul>
+  </div>
+
+  <h2>운영자 및 문의</h2>
+  <ul>
+    <li>운영 채널: 투데이사주 (@todaysaju)</li>
+    <li>문의 이메일: <a href="mailto:todaysaju@gmail.com">todaysaju@gmail.com</a></li>
+  </ul>
+
+  <footer>
+    <p>
+      <a href="./privacy.html">개인정보처리방침</a> |
+      <a href="./terms.html">서비스 약관</a> |
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a> |
+      <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 서비스 약관</a>
+    </p>
+  </footer>
+</body>
+</html>
